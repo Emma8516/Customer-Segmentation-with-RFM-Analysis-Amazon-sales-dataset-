@@ -1,0 +1,64 @@
+# Customer Segmentation with RFM Analysis
+📖 Project Overview
+This project applies RFM (Recency, Frequency, Monetary) analysis to segment customers and identify the most valuable groups for an e-commerce business.
+The main objective is to solve the question:
+👉 “Who are our most valuable customers, and how should we treat them differently?”
+To complement this, I also conducted basic product profitability analysis (categories & star products) to connect customer insights with product-level strategy.
+
+🎯 Problem Statement
+Businesses often struggle with:
+Identifying high-value customers who drive the majority of revenue.
+Differentiating between loyal customers, frequent buyers, and at-risk customers.
+Allocating resources effectively across customer retention and product strategy.
+This project addresses these challenges using RFM analysis + customer segmentation.
+
+🛠️ Methodology
+🔹 Step 1. Data Preparation
+Cleaned sales dataset
+Aggregated transactions per customer
+🔹 Step 2. RFM Calculation
+Recency = Days since last purchase
+Frequency = Number of orders
+Monetary = Total spending
+🔹 Step 3. Custom Binning & Scoring
+Assigned scores (1–5) to R, F, M values using manually defined bins (small dataset).
+Combined into RFM Score (3–15) and RFM Group (e.g., 553).
+🔹 Step 4. Customer Segmentation
+Rule-based segmentation:
+Champions → high R, F, M
+Loyal Customers → high R & F, medium M
+Frequent Buyers → high F, lower M
+At-Risk / Lost → low R, declining activity
+🔹 Step 5. Reporting & Visualization
+Segment distribution
+Top 10 valuable customers
+Champion customer list
+
+📊 Key Results
+1️⃣ RFM Findings
+Total Customers: 10
+Customer Segments Identified: 3 (Champions, Loyal, Frequent Buyers)
+Highest RFM Score: 14
+Average RFM Score: 11.9
+Champions (2 customers):
+Jane Smith (554)
+Olivia Wilson (454)
+Loyal Customers (5 customers):
+Emma Clark, Daniel Harris, David Lee, Chris White, Sophia Miller
+Frequent Buyers (3 customers):
+Emily Johnson, John Doe, Michael Brown
+
+2️⃣ Additional Product Analysis (Supporting Insight)
+Most Profitable Category: Electronics ($129,950 revenue)
+Star Products (Pareto 80/20): Refrigerator, Laptop, Smartphone (together = 75.8% of revenue)
+Insight: Revenue is highly concentrated in few products, matching the idea that Champions often purchase big-ticket items.
+
+💡 Business Insights
+Customer Strategy:
+Protect Champions with VIP programs & loyalty rewards.
+Upsell Loyal Customers to increase their monetary contribution.
+Target Frequent Buyers with bundles and cross-selling.
+Plan reactivation campaigns for potential At-Risk customers.
+Product Strategy:
+Align high-value customers with high-revenue products (Refrigerator, Laptop, Smartphone).
+Maintain low-margin products as variety but focus marketing spend on star products.
